@@ -1,0 +1,19 @@
+# Simulink / MATLAB generated files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.slx.original
+*.slx.r20*
+*_grt_rtw/
+*_ert_rtw/
+
+# Office and OS leftovers
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Third-party input files, downloaded separately (see README)
+simulation/torso.mat
+simulation/robotParameters.m

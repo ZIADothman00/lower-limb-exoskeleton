@@ -1,0 +1,7 @@
+* text=auto
+*.slx binary
+*.mat binary
+*.pdf binary
+*.avi binary
+*.STL binary
+*.STEP -text
